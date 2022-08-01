@@ -31,21 +31,6 @@ Original Creator of Apache Spark <br>
 
 -----------
 
-## [Foreword by Dr. Matei Zaharia](https://github.com/mahmoudparsian/data-algorithms-with-spark/blob/master/docs/FOREWORD_by_Dr_Matei_Zaharia.md) (Original Creator of Apache Spark)
-
-
-----------
-
-> "... This  book  will be a  great resource for <br>
-> both readers looking  to  implement  existing <br>
-> algorithms in a scalable fashion and readers <br>
-> who are developing new, custom algorithms  <br>
-> using Spark. ..."
->
-> [Dr. Matei Zaharia](https://cs.stanford.edu/people/matei/) <br>
-> Original Creator of Apache Spark <br>
-
-----------
 
 ## Book Chapters
 
